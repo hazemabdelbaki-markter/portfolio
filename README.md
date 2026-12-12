@@ -1,7 +1,7 @@
 # Hazem Abdelbaki · Marketing & Campaigns
 
-[Open the portfolio on GitHub Pages](https://hazemabdelbaki-markter.github.io/portfolio/)
+[View the portfolio](https://hazemabdelbaki-markter.github.io/portfolio/)
 
-Selected work in Qatar for Regency Fleets and KAHRAMAA (through United for Manpower Solutions).
+Selected campaigns, social media designs and corporate communication work in Qatar. All six images are from Hazem Abdelbaki’s portfolio.
 
-The site is self-contained. Open index.html locally or serve the repository root on GitHub Pages from main. The illustrated covers are editorial graphics for this website.
+Open index.html with the JPEG files in the same folder. GitHub Pages serves the root of main.
